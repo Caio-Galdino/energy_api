@@ -21,7 +21,6 @@ def ping_device(host, timeout_sec=2):
 
 
 # Alert message URLs (Replace 'YOUR_API_KEY' with your actual CallMeBot API key)
-# Note: Do not commit your real API key to public repositories.
 API_KEY = "YOUR_API_KEY"
 BASE_URL = f"https://api.callmebot.com/telegram/group.php?apikey={API_KEY}&text="
 
